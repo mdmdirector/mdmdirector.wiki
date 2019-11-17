@@ -1,5 +1,24 @@
 The following is a high level example unsupported & only meant to provide some indication of deployment
 
+
+## Resources
+
+The MDMDirector deployment consists of a few Kubernetes resources:
+
+- `mdmdirector-webserver` deployment: This deployment ensures the mdmdirector webserver is running and ready to receive requests.
+- `mdmdirector-loadbalancer` service" This is a basic load balancer for routing traffic to the `mdmdirector-webserver` pods
+
+### Creating Secrets
+
+The recommended method for creating secrets is to save the secret values into files, and then create the secret resources using the `kubectl create secret` command. 
+
+```shell 
+$ # Create a number of secrets for use 
+$ vim db-username.txt db-password.txt 
+$ # Create DB secret resource
+$ kubectl create secret generic mdmdirector-postgress --from-file=address=db-password.txt --from-file=database=db-username.txt
+```
+
 [Service](https://kubernetes.io/docs/concepts/services-networking/service/)
 
 ```yaml
