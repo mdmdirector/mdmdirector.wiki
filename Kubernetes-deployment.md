@@ -1,4 +1,4 @@
-The following is a high level example unsupported & only meant to provide some indication of deployment
+The following is a high level example unsupported & only meant to provide some indication of deployment stratagies.
 
 
 ## Resources
