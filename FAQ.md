@@ -5,9 +5,11 @@ Questions / FAQ
 * Does MDMDirector manage profiles it does not know about? 
   * **No** MDMDirector cannot take action on profiles it does know about therefore it's safe to deploy without it removing existing profiles deployed
 * Can MDMDirector manage existing profiles ?  
-  * **Yes** It can however these must be imported again into director
+  * **Yes** It can however these must be imported again into MDMDirector
 * Can MDMDirector apply profiles based on serial
   * **Yes** The rest api supports applying based on serial
 * Can MDMDirector apply profiles to all devices
-  * **Yes** The rest api supports the [*] wildcard native to micromdm 
+  * **Yes** The rest api supports the [*] wildcard native to MicroMDM
+* Does MDMDirector make it easier to use MicroMDM
+  * **Maybe** You definitely still need to understand what MicroMDM is doing under the hood
 
