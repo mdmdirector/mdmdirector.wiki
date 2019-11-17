@@ -13,6 +13,16 @@ The recommended method for creating `kuberneetes secrets` is to save the secret 
 
 _Note kuberneetes secrets are not secret they're just stored as base64 encoded values and you consider the use of unsafe please consider other secret storage mechanisms such as [Hashicorp Vault]_
 
+
+### MDMDirector Password
+
+MDMDirector uses simple authentication it is advised to use a complex randomly generated password for this such
+
+```shell
+# Generate a "random" 32 char password
+openssl rand -base64 32
+```
+
 ```shell
 # Create the secrets as needed below is relevant examples.
 echo -n $password > db-password
