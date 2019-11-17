@@ -7,13 +7,6 @@ The MDMDirector deployment consists of a few Kubernetes resources:
 - `mdmdirector-webserver` deployment: This deployment ensures the mdmdirector webserver is running and ready to receive requests.
 - `mdmdirector-loadbalancer` service" This is a basic load balancer for routing traffic to the `mdmdirector-webserver` pods
 
-### Creating Secrets
-
-The recommended method for creating `kuberneetes secrets` is to save the secret values into files, and then create the secret resources using the `kubectl create secret` command.
-
-_Note kuberneetes secrets are not secret they're just stored as base64 encoded values and you consider the use of unsafe please consider other secret storage mechanisms such as [Hashicorp Vault]_
-
-
 ### MDMDirector Password
 
 MDMDirector uses simple authentication it is advised to use a complex randomly generated password for this such
@@ -22,6 +15,12 @@ MDMDirector uses simple authentication it is advised to use a complex randomly g
 # Generate a "random" 32 char password
 openssl rand -base64 32
 ```
+
+### Creating Secrets
+
+The recommended method for creating `kuberneetes secrets` is to save the secret values into files, and then create the secret resources using the `kubectl create secret` command.
+
+_Note kuberneetes secrets are not secret they're just stored as base64 encoded values and you consider the use of unsafe please consider other secret storage mechanisms such as [Hashicorp Vault]_
 
 ```shell
 # Create the secrets as needed below is relevant examples.
