@@ -2,7 +2,12 @@ When you're just starting to use mdmdirector on a server, you might run
 
 ```shell
 mdmdirector -cert '/path/to/certificate' \
-    -dbconnection 'host=127.0.0.1 port=5432 user=postgres dbname=postgres password=password sslmode=disable' \
+    -db-username='db_username' \
+    -db-host='db_host' \
+    -db-port=5432 \
+    -db-name='db_name' \
+    -db-password='db_password' \
+    -db-sslmode=disable \
     -micromdmapikey 'supersecret' \
     -micromdmurl 'https://mdm.acme.com' \
     -password 'supersecret'
@@ -28,7 +33,12 @@ After=network.target
 
 [Service]
 ExecStart=/usr/local/bin/mdmdirector  -cert '/path/to/certificate' \
-    -dbconnection 'host=127.0.0.1 port=5432 user=postgres dbname=postgres password=password sslmode=disable' \
+    -db-username='db_username' \
+    -db-host='db_host' \
+    -db-port=5432 \
+    -db-name='db_name' \
+    -db-password='db_password' \
+    -db-sslmode=disable \
     -micromdmapikey 'supersecret' \
     -micromdmurl 'https://mdm.acme.com' \
     -password 'supersecret'
