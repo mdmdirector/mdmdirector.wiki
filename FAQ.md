@@ -8,8 +8,8 @@ Questions / FAQ
   * **Yes** It can however these must be imported again into MDMDirector
 * Can MDMDirector apply profiles based on serial
   * **Yes** The rest api supports applying based on serial
-* Can MDMDirector apply profiles to all devices
-  * **Yes** The rest api supports the [*] wildcard native to MicroMDM
+* Can MDMDirector apply profiles / InstallApplications to all devices?
+  * **Yes** The rest api supports the `*` wildcard in place of a serial number or UDID
 * Does MDMDirector make it easier to use MicroMDM
   * **Maybe** You definitely still need to understand what MicroMDM is doing under the hood
 
