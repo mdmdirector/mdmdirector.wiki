@@ -5,7 +5,7 @@ MdmDirector supports storing keys such as Device Lock keys to the Crypt-Server n
 To configure this you must pass the flag `escrowurl` with a suitable check-in endpoint such as 
 
 ```sh
-escrowurl=https://crypt.company.com/checkin
+escrowurl=https://crypt.company.com/checkin/
 ```
 
 PR's are welcome if you wish to add support for any other backends.   
